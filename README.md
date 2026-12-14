@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ammara Hussain — Portfolio Website
 
 A responsive personal portfolio built with **HTML5, CSS3 and vanilla JavaScript**.
@@ -35,3 +36,6 @@ git remote add origin https://github.com/Ammara-Hussain/ammara-portfolio.git
 git push -u origin main
 ```
 If you already created the repository on GitHub, use its exact HTTPS URL for `git remote add origin`.
+=======
+# Final-Portfolio
+>>>>>>> a8a9bec07eed4c8cd49ba2518ea322520667ac1f
